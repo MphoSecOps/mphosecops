@@ -1,50 +1,85 @@
 # Hi, I'm Mpho Magasoane 👋
 
-### IT Graduate | Aspiring DevOps Engineer | Future DevSecOps Professional
+### IT Graduate | Aspiring DevOps Engineer | Junior Cybersecurity Analyst in Training | Future DevSecOps Professional
 
-I am an IT Software Development graduate passionate about Linux, infrastructure, automation, and cloud technologies.
+I am a **deaf IT Software Development graduate** passionate about technology, infrastructure, automation, cloud computing, and cybersecurity.
 
-I am currently building practical skills through a structured **180-Day DevOps Engineering Learning Journey**, focusing on Linux administration, Bash scripting, Git, system administration, and automation.
+Being deaf does not limit my passion for technology, my ability to learn, or my determination to build a successful career in IT. I believe in continuous learning, problem-solving, and demonstrating my abilities through practical work.
 
-I believe in learning through hands-on practice, building real projects, troubleshooting problems, and documenting my progress.
+I am currently developing my technical skills through two structured, hands-on learning journeys:
 
-My immediate career goal is to become a **Junior DevOps Engineer**. My long-term ambition is to grow into DevSecOps and Application Security (AppSec), combining infrastructure automation with security best practices.
+- **180-Day DevOps Engineering Journey** – Building practical skills in Linux administration, Bash scripting, Git, system administration, Docker, CI/CD, automation, and cloud technologies.
+- **82-Day Junior Cybersecurity Analyst Journey** – Developing cybersecurity knowledge in security fundamentals, networking, threat detection, security monitoring, incident response, vulnerability management, and defensive security.
 
-> **My philosophy:** Learn it. Practise it. Build it. Document it. Improve it.
+I am also preparing for the **CompTIA Security+ (SY0-801)** certification to strengthen my cybersecurity knowledge.
+
+My approach is simple: learn through practical exercises, build real-world projects, troubleshoot technical problems, document my progress, and publish my work on GitHub.
+
+My long-term ambition is to combine DevOps engineering and cybersecurity to become a **DevSecOps / Cloud Security Engineer**.
+
+> **My philosophy:** Learn it. Practise it. Build it. Secure it. Document it. Improve it.
 
 ---
 
 ## 🎯 Career Roadmap
 
-- 📍 **Current focus:** DevOps Engineering fundamentals
-- 🐧 **Learning:** Linux (Ubuntu), Bash scripting, Git, and system administration
-- ⚙️ **Next milestones:** Docker, CI/CD, GitHub Actions, and cloud fundamentals
-- ☁️ **Future development:** Cloud infrastructure and Infrastructure as Code
-- 🔐 **Long-term direction:** DevSecOps and Application Security (AppSec)
-- 💼 **Career interests:** Junior DevOps Engineer, DevOps Intern, Cloud Support Engineer, and IT Support
+- 📍 **Current Focus:** DevOps Engineering and Cybersecurity.
+- 🐧 **DevOps Learning:** Linux, Ubuntu, Bash scripting, Git, and system administration.
+- 🔐 **Cybersecurity Learning:** Security fundamentals, networking, threat detection, monitoring, and incident response.
+- 🛡️ **Certification Preparation:** CompTIA Security+ (SY0-801).
+- ⚙️ **Next Milestones:** Docker, CI/CD, GitHub Actions, vulnerability scanning, and security tools.
+- ☁️ **Cloud Development:** AWS, Azure, cloud infrastructure, and cloud security.
+- 🚀 **Long-Term Goal:** DevSecOps and Cloud Security Engineering.
+
+### 💼 Career Interests
+
+- Junior DevOps Engineer
+- Junior Cybersecurity Analyst
+- Security Operations Centre (SOC) Analyst
+- Cloud Support Engineer
+- Junior Cloud Security Engineer
+- DevSecOps Engineer (long-term goal)
+
+---
 
 ## 🛠️ Skills & Technologies
 
-### Currently Learning
+### 🐧 DevOps Engineering — Currently Learning
 
-- Linux administration (Ubuntu)
-- Linux command line
-- Bash scripting and automation
+- Linux Administration (Ubuntu)
+- Linux Command Line
+- Bash Scripting and Automation
 - Git and GitHub
-- System monitoring and troubleshooting
-- Technical documentation
+- System Administration
+- System Monitoring and Troubleshooting
+- Technical Documentation
 
-### Next Technologies to Learn
+### 🔐 Cybersecurity — Currently Learning
 
-- Docker and containerisation
-- CI/CD pipelines
+- Cybersecurity Fundamentals
+- Networking Fundamentals
+- Security Principles
+- Threat Detection and Analysis
+- Security Monitoring
+- Incident Response Fundamentals
+- Vulnerability Management
+- Defensive Security
+- Security Operations (SOC) Fundamentals
+
+### ☁️ Upcoming Technologies
+
+- Docker and Containerisation
+- CI/CD Pipelines
 - GitHub Actions
-- AWS and cloud fundamentals
+- AWS and Azure Fundamentals
+- Cloud Security
 - Infrastructure as Code
-- Monitoring and logging
-- DevOps security fundamentals
+- Vulnerability Scanning
+- Security Automation
+- DevSecOps Practices
+- Monitoring and Logging
 
-### Existing IT Foundation
+### 💻 Existing IT Foundation
 
 - **Programming:** JavaScript, C#
 - **Frontend:** HTML5, CSS3, React.js
@@ -52,74 +87,101 @@ My immediate career goal is to become a **Junior DevOps Engineer**. My long-term
 - **Databases:** SQL and NoSQL
 - **Version Control:** Git and GitHub
 
-*I am continuously strengthening my infrastructure, automation, and cloud engineering capabilities.*
+---
 
-## 🚀 Featured Projects
+## 🚀 Featured Learning Journeys & Projects
 
 ### 1. DevOps Engineer — 180-Day Learning Journey
 
 **Status:** 🟡 In Progress
 
-A structured hands-on learning journey focused on developing practical DevOps engineering skills.
+A structured, hands-on learning programme focused on developing practical DevOps engineering skills.
 
-Topics include:
-
+**Topics:**
 - Linux fundamentals and administration
 - Bash scripting and automation
-- Git and GitHub version control
+- Git and GitHub
 - System administration and troubleshooting
 - Docker and containerisation
-- CI/CD and automation
+- CI/CD pipelines
 - Cloud infrastructure fundamentals
+- Infrastructure as Code
+- DevOps security fundamentals
 
-**Repository:** [Add your actual DevOps repository link]
-
-### 2. Linux Server Health Check Script
+### 2. Junior Cybersecurity Analyst — 82-Day Learning Journey
 
 **Status:** 🟡 In Progress
 
-A Bash automation project designed to collect essential Linux system information and practise system administration.
+A practical cybersecurity learning programme designed to develop foundational knowledge and hands-on skills for an entry-level cybersecurity analyst role.
 
-Planned features:
+**Topics:**
+- Cybersecurity fundamentals
+- Networking and security concepts
+- Threat identification and analysis
+- Security monitoring
+- Incident response
+- Vulnerability management
+- Defensive security practices
+- Security analysis and documentation
 
-- Display operating system information
-- Monitor disk space usage
-- Check memory utilisation
-- Display system uptime
-- Generate basic system health reports
-- Document execution and troubleshooting steps
+**Repository:** [Junior Cybersecurity Analyst Projects](https://github.com/MphoSecOps/jnr-cybersecurity-analyst-90-days)
 
-### 3. Future DevOps Projects
+### 3. CompTIA Security+ — SY0-801
 
-As I develop my skills, I plan to build:
+**Status:** 🟡 Exam Preparation
 
-- Automated Linux backup scripts
-- Dockerised application deployment
-- CI/CD pipeline using GitHub Actions
-- Linux server monitoring and logging
-- Cloud infrastructure deployment
-- Infrastructure as Code projects
+My independent certification preparation journey, focusing on understanding cybersecurity concepts, practising exam questions, and developing the knowledge required to pass the certification examination.
 
-*Projects will be published as I complete the practical work and documentation.*
+### 4. Future DevOps & Cybersecurity Projects
+
+- Linux Server Health Check Script
+- Automated Linux Backup Script
+- Linux Security Auditing Script
+- Dockerised Application Deployment
+- CI/CD Pipeline using GitHub Actions
+- Vulnerability Scanning Projects
+- Security Monitoring and Log Analysis
+- Cloud Infrastructure Deployment
+- Cloud Security Projects
+- DevSecOps Automation Projects
+
+---
 
 ## 📚 My Learning Approach
 
-I follow a practical learning process:
+I believe in learning through practical experience.
 
 1. Understand the technology and its fundamentals.
-2. Practise using hands-on labs.
-3. Build small, practical projects.
-4. Troubleshoot errors and document solutions.
-5. Publish projects and evidence of learning on GitHub.
-6. Review my progress and continuously improve.
+2. Study concepts through structured lessons.
+3. Practise using hands-on labs.
+4. Complete practical challenges.
+5. Build real-world projects.
+6. Troubleshoot errors and document solutions.
+7. Publish completed work on GitHub.
+8. Review progress and continuously improve.
 
-I believe that consistent practice, problem-solving, and practical experience are essential to becoming a successful DevOps Engineer.
+As a deaf technology professional, I value accessible learning, written technical documentation, visual demonstrations, and hands-on experience.
+
+I believe that determination, consistency, and practical skills create opportunities.
+
+---
+
+## 🎓 Certifications & Learning Goals
+
+| Certification | Status |
+|---|---|
+| CompTIA Security+ (SY0-801) | 📚 Preparing |
+| AWS Certifications | 🎯 Future Goal |
+| Microsoft Azure Certifications | 🎯 Future Goal |
+| Kubernetes Certifications | 🎯 Future Goal |
+
+---
 
 ## 🤝 Let's Connect
 
-I am open to connecting with IT professionals, DevOps engineers, cloud practitioners, and recruiters.
+I am open to connecting with IT professionals, DevOps engineers, cybersecurity analysts, cloud engineers, security practitioners, and recruiters.
 
-I am also interested in entry-level opportunities where I can contribute, learn, and grow professionally.
+I welcome inclusive workplaces and opportunities where I can contribute my skills, demonstrate my abilities, gain experience, and grow professionally.
 
 - 💻 **GitHub:** [MphoSecOps](https://github.com/MphoSecOps)
 - 💼 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/mpho-magasoane-2154b430)
@@ -129,4 +191,4 @@ I am also interested in entry-level opportunities where I can contribute, learn,
 
 ⭐ Thank you for visiting my GitHub profile!
 
-**Building practical skills, one project at a time. 🚀**
+**Deaf. Determined. Building. Automating. Securing. Improving. One project at a time. 🚀**
